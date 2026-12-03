@@ -73,7 +73,7 @@
   flex: 0 1 auto;
   min-width: 0;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 0;
   font-weight: 650;
   min-height: 28px;
@@ -82,8 +82,11 @@
 @media (max-width: 480px) {
   .hero-ui.hero-illustration-panel .hero-pills { gap: 4px; }
   .hero-ui.hero-illustration-panel .hero-pills span {
-    font-size: 9.5px;
+    font-size: 8.5px;
     padding: 0 5px;
     min-height: 26px;
   }
 }
+
+/* Secciones accesibles desde el menu fijo */
+#enfoque{scroll-margin-top:110px;}
