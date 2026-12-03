@@ -59,3 +59,31 @@
 .hero-image-shell { border-radius: 6px; }
 .hero-feature-image { border-radius: 4px; }
 .hero-pills span { border-radius: 7px; background: rgba(255,255,255,.09); }
+
+
+/* Ajuste de etiquetas de la portada: tres opciones en una sola fila. */
+.hero-ui.hero-illustration-panel .hero-pills {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+}
+.hero-ui.hero-illustration-panel .hero-pills span {
+  flex: 0 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  font-size: 10px;
+  letter-spacing: 0;
+  font-weight: 650;
+  min-height: 28px;
+  padding: 0 8px;
+}
+@media (max-width: 480px) {
+  .hero-ui.hero-illustration-panel .hero-pills { gap: 4px; }
+  .hero-ui.hero-illustration-panel .hero-pills span {
+    font-size: 8.5px;
+    padding: 0 5px;
+    min-height: 26px;
+  }
+}
