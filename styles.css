@@ -45,3 +45,17 @@
 @media(max-width:850px){.work-heading{grid-template-columns:1fr;gap:16px}.work-steps{gap:12px}.work-step{padding:21px}.work-banner{flex-direction:column;align-items:flex-start;padding:28px}}
 @media(max-width:650px){.work-steps{grid-template-columns:1fr}.work-step{min-height:220px}.work-heading h2{font-size:29px}.work-banner{gap:20px}.work-banner .button{width:100%;text-align:center;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.work-step{transition:none}}
+
+
+/* Portada 2027: marco limpio, sin elementos flotantes; ilustración original intacta. */
+.hero-ui.hero-illustration-panel {
+  transform: none;
+  animation: none;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(5,18,30,.24);
+  background: rgba(255,255,255,.055);
+  backdrop-filter: none;
+}
+.hero-image-shell { border-radius: 6px; }
+.hero-feature-image { border-radius: 4px; }
+.hero-pills span { border-radius: 7px; background: rgba(255,255,255,.09); }
